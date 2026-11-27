@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="14 real Black Friday 2026 deals, each price-checked on 27 November 2026 at its store. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Deal<span class="hound">Hound</span> — Black Friday 2026</h1>
+  <p class="tag">Real deals, checked today at the store — not list-price theatre.</p>
+  <p class="stats"><b>14 deals</b> · <b>4 stores</b> · <b>6 categories</b> · <b>$3,824 total savings</b> · all prices read 27 Nov 2026</p>
+</header>
+<main>
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search deals — try “OLED” or “headphones”" aria-label="Search deals">
+    <label>Store
+      <select id="store-filter" aria-label="Filter by store"></select>
+    </label>
+    <label>Min. discount
+      <select id="discount-filter" aria-label="Minimum discount">
+        <option value="0">Any</option>
+        <option value="20">20% or more</option>
+        <option value="30">30% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort" aria-label="Sort deals">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+      </select>
+    </label>
+  </div>
+  <nav class="pills" id="category-pills" aria-label="Filter by category"></nav>
+  <p id="result-count"></p>
+  <section id="deal-list" aria-live="polite"></section>
+  <section id="deal-detail" hidden></section>
+</main>
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>Each price was read on Black Friday, 27 November 2026, on the store’s own
+  product page (Best Buy, Amazon, Walmart) or in a dated deals report that
+  names the store. “Usual” is the comparable price the store shows beside the
+  sale price. The verdict on each card says whether the cut is really a deal:
+  all-time low, strong (40%+ off), good (20–39% off), or modest but rare
+  (consoles almost never go on sale). Prices move fast — confirm the price in
+  your cart before you pay. Sale ends Cyber Monday, 30 November 2026.</p>
+  <p>DealHound is an independent finder built for make.fun’s Black Friday
+  bounty. It is not affiliated with Best Buy, Amazon, Walmart or Nintendo.</p>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
